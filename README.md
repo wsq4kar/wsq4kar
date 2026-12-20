@@ -1,7 +1,5 @@
 <!-- Profile README — wsq4kar -->
-<!-- Optional banner: uncomment after uploading banner.png to this repository.
-<p align="center"><img src="./banner.png" width="100%" alt="Profile banner"></p>
--->
+<p align="center"><img src="./banner.png" width="100%" alt="Anime girl in a dark, foggy forest"></p>
 
 <h1 align="center">wsq4kar</h1>
 <p align="center"><code>Linux · Systems · Networks · AI</code></p>
